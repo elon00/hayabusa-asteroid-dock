@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hayabusa_asteroid_dock_reentrancy_blocked
+#print axioms hayabusa_asteroid_dock_underpaid_rejected
+#print axioms hayabusa_asteroid_dock_zero_owner_rejected
+#print axioms hayabusa_asteroid_dock_mint_preserves_cap
+#print axioms hayabusa_asteroid_dock_mint_conserves_supply_diff
+end LeanVerify
